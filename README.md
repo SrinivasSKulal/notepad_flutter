@@ -2,6 +2,7 @@
 # Note App Mk1
 
 A simple Flutter-based note-taking application with color-coded notes, persistent storage using SQLite, and the ability to create, edit, and delete notes.
+Inspired from [here](https://github.com/santhalakshminarayana/zehero-note)
 
 ## Features
 
